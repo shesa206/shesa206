@@ -1,6 +1,6 @@
 {
-  "versi": 2,
-  "diperbarui": "2026-11-21",
+  "versi": 3,
+  "diperbarui": "2026-12-10",
   "jumlah": 26,
   "resep": [
     {
@@ -32,7 +32,20 @@
         "Masukkan telur, orak-arik hingga setengah matang.",
         "Tambahkan nasi, kecap manis, dan garam, lalu aduk rata.",
         "Masak hingga nasi panas merata, lalu angkat dan sajikan."
-      ]
+      ],
+      "harga": [
+        6000,
+        3000,
+        2000,
+        1000,
+        5000,
+        2000,
+        3000
+      ],
+      "wiki": "Nasi goreng",
+      "kota_asal": "Solo",
+      "lat": -7.5755,
+      "lon": 110.8243
     },
     {
       "id": 2,
@@ -63,7 +76,20 @@
         "Masak dengan api sedang sambil sesekali diaduk.",
         "Kecilkan api setelah santan menyusut, lalu terus aduk agar tidak gosong.",
         "Masak hingga bumbu kering dan berwarna cokelat gelap, sekitar 3 jam."
-      ]
+      ],
+      "harga": [
+        140000,
+        25000,
+        2000,
+        2000,
+        2000,
+        15000,
+        1000
+      ],
+      "wiki": "Rendang",
+      "kota_asal": "Bukittinggi",
+      "lat": -0.3056,
+      "lon": 100.3692
     },
     {
       "id": 3,
@@ -94,7 +120,20 @@
         "Masukkan tumisan ke dalam kaldu ayam, masak 15 menit.",
         "Tata soun, kol, suwiran ayam, dan telur dalam mangkuk.",
         "Siram dengan kuah panas dan taburi koya."
-      ]
+      ],
+      "harga": [
+        45000,
+        0,
+        2000,
+        2000,
+        10000,
+        15000,
+        8000
+      ],
+      "wiki": "Soto Lamongan",
+      "kota_asal": "Lamongan",
+      "lat": -7.1167,
+      "lon": 112.4167
     },
     {
       "id": 4,
@@ -125,7 +164,19 @@
         "Tumis bumbu hingga harum bersama serai.",
         "Masukkan tumisan dan daging ke dalam kaldu, masak 30 menit.",
         "Sajikan dengan nasi, tauge, dan sambal."
-      ]
+      ],
+      "harga": [
+        70000,
+        5000,
+        0,
+        2000,
+        8000,
+        6000
+      ],
+      "wiki": "Rawon",
+      "kota_asal": "Surabaya",
+      "lat": -7.2575,
+      "lon": 112.7521
     },
     {
       "id": 5,
@@ -156,7 +207,20 @@
         "Tambahkan air asam jawa dan air hangat hingga saus kental.",
         "Tata sayuran, kentang, telur, tahu, tempe, dan lontong di piring.",
         "Siram dengan saus kacang dan sajikan dengan kerupuk."
-      ]
+      ],
+      "harga": [
+        10000,
+        10000,
+        8000,
+        8000,
+        6000,
+        6000,
+        2000
+      ],
+      "wiki": "Gado-gado",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
     },
     {
       "id": 6,
@@ -186,7 +250,16 @@
         "Tuang air es sedikit demi sedikit sambil diaduk hingga adonan agak kental.",
         "Celupkan pisang ke dalam adonan hingga terbalut rata.",
         "Goreng dalam minyak panas hingga keemasan, lalu tiriskan."
-      ]
+      ],
+      "harga": [
+        12000,
+        3000,
+        1000,
+        1000,
+        1000,
+        5000
+      ],
+      "wiki": "Pisang goreng"
     },
     {
       "id": 7,
@@ -214,7 +287,18 @@
         "Ambil sedikit adonan, pipihkan, isi dengan gula merah, lalu bulatkan.",
         "Rebus bola ketan hingga mengapung, angkat dan tiriskan.",
         "Gulingkan di atas kelapa parut yang sudah diberi garam."
-      ]
+      ],
+      "harga": [
+        6000,
+        2000,
+        4000,
+        5000,
+        500
+      ],
+      "wiki": "Klepon",
+      "kota_asal": "Salatiga",
+      "lat": -7.3305,
+      "lon": 110.5084
     },
     {
       "id": 8,
@@ -242,7 +326,18 @@
         "Dinginkan sirup dan santan.",
         "Masukkan cendol ke dalam gelas, tambahkan es batu.",
         "Tuang santan dan sirup gula merah, lalu sajikan."
-      ]
+      ],
+      "harga": [
+        8000,
+        7000,
+        5000,
+        2000,
+        3000
+      ],
+      "wiki": "Es cendol",
+      "kota_asal": "Bandung",
+      "lat": -6.9175,
+      "lon": 107.6191
     },
     {
       "id": 9,
@@ -271,7 +366,18 @@
         "Masukkan gula merah dan garam, aduk hingga larut.",
         "Kecilkan api, masak 10 menit hingga wangi.",
         "Saring dan sajikan selagi hangat."
-      ]
+      ],
+      "harga": [
+        3000,
+        0,
+        2000,
+        1000,
+        500
+      ],
+      "wiki": "Wedang jahe",
+      "kota_asal": "Magelang",
+      "lat": -7.4797,
+      "lon": 110.2177
     },
     {
       "id": 10,
@@ -301,7 +407,17 @@
         "Masukkan kol, wortel, tauge, dan daun bawang, aduk rata.",
         "Ambil satu sendok adonan, lalu goreng dalam minyak panas.",
         "Angkat setelah kuning keemasan dan tiriskan."
-      ]
+      ],
+      "harga": [
+        2000,
+        1500,
+        1500,
+        3000,
+        1000,
+        1000,
+        3000
+      ],
+      "wiki": "Bakwan"
     },
     {
       "id": 11,
@@ -334,7 +450,21 @@
         "Isi tahu dan kulit pangsit dengan sisa adonan; kukus tahu dan goreng pangsit.",
         "Didihkan kaldu, beri garam, merica, dan bawang putih goreng.",
         "Tata bakso, tahu, dan pangsit di mangkuk, siram kuah panas, taburi daun bawang."
-      ]
+      ],
+      "harga": [
+        65000,
+        3000,
+        2500,
+        3000,
+        10000,
+        5000,
+        5000,
+        3000
+      ],
+      "wiki": "Bakso malang",
+      "kota_asal": "Malang",
+      "lat": -7.9666,
+      "lon": 112.6326
     },
     {
       "id": 12,
@@ -366,7 +496,21 @@
         "Tambahkan bumbu halus, lengkuas, gula jawa, dan santan.",
         "Masak dengan api kecil selama 3 sampai 4 jam sambil sesekali diaduk hingga santan menyusut.",
         "Sajikan dengan nasi hangat, krecek, dan ayam opor."
-      ]
+      ],
+      "harga": [
+        20000,
+        20000,
+        5000,
+        15000,
+        2000,
+        1000,
+        6000,
+        2000
+      ],
+      "wiki": "Gudeg",
+      "kota_asal": "Yogyakarta",
+      "lat": -7.7956,
+      "lon": 110.3695
     },
     {
       "id": 13,
@@ -396,7 +540,19 @@
         "Rebus hingga mengapung, angkat dan tiriskan.",
         "Rebus semua bahan cuko hingga mengental, lalu saring.",
         "Goreng pempek hingga kuning keemasan, potong, dan siram dengan cuko."
-      ]
+      ],
+      "harga": [
+        55000,
+        6000,
+        0,
+        10000,
+        1000,
+        12000
+      ],
+      "wiki": "Pempek",
+      "kota_asal": "Palembang",
+      "lat": -2.9761,
+      "lon": 104.7754
     },
     {
       "id": 14,
@@ -428,7 +584,21 @@
         "Tumis bumbu halus hingga harum, masukkan ke dalam rebusan.",
         "Tambahkan kacang tanah halus dan garam, masak hingga kuah mengental.",
         "Sajikan panas dengan ketupat, bawang goreng, dan perasan jeruk nipis."
-      ]
+      ],
+      "harga": [
+        70000,
+        25000,
+        0,
+        6000,
+        2000,
+        2000,
+        7000,
+        2000
+      ],
+      "wiki": "Coto makassar",
+      "kota_asal": "Makassar",
+      "lat": -5.1477,
+      "lon": 119.4327
     },
     {
       "id": 15,
@@ -459,7 +629,20 @@
         "Lumuri seluruh ayam dengan sisa bumbu.",
         "Bungkus ayam dengan daun pisang, kukus selama 2 jam.",
         "Panggang sebentar hingga kulitnya kecokelatan, lalu sajikan."
-      ]
+      ],
+      "harga": [
+        65000,
+        15000,
+        2000,
+        2000,
+        4000,
+        3000,
+        3000
+      ],
+      "wiki": "Ayam betutu",
+      "kota_asal": "Gianyar",
+      "lat": -8.544,
+      "lon": 115.3255
     },
     {
       "id": 16,
@@ -491,7 +674,21 @@
         "Lumuri ikan dengan jeruk nipis dan garam.",
         "Tumis bumbu halus dan serai, beri air, lalu masukkan ikan dan masak hingga matang.",
         "Tambahkan kemangi, lalu sajikan bersama papeda."
-      ]
+      ],
+      "harga": [
+        6000,
+        0,
+        35000,
+        2000,
+        2000,
+        2000,
+        7000,
+        1000
+      ],
+      "wiki": "Papeda",
+      "kota_asal": "Jayapura",
+      "lat": -2.5337,
+      "lon": 140.7181
     },
     {
       "id": 17,
@@ -524,7 +721,21 @@
         "Tambahkan kaldu, tomat, dan kol.",
         "Masukkan mie, kecap manis, dan garam, aduk hingga bumbu meresap.",
         "Taburi daun bawang, sajikan dengan emping dan acar bawang."
-      ]
+      ],
+      "harga": [
+        12000,
+        35000,
+        2000,
+        3000,
+        1000,
+        10000,
+        5000,
+        3000
+      ],
+      "wiki": "Mi aceh",
+      "kota_asal": "Banda Aceh",
+      "lat": 5.5483,
+      "lon": 95.3238
     },
     {
       "id": 18,
@@ -556,7 +767,21 @@
         "Masukkan tumisan ke kaldu ayam, beri garam.",
         "Didihkan kembali hingga kuah harum.",
         "Tata ketupat, bihun, ayam suwir, telur, dan perkedel, lalu siram kuah."
-      ]
+      ],
+      "harga": [
+        65000,
+        0,
+        2000,
+        2000,
+        3000,
+        5000,
+        7500,
+        15000
+      ],
+      "wiki": "Soto Banjar",
+      "kota_asal": "Banjarmasin",
+      "lat": -3.3186,
+      "lon": 114.5944
     },
     {
       "id": 19,
@@ -587,7 +812,20 @@
         "Masak bahan bubur sumsum hingga mengental.",
         "Potong pisang ijo, tata di mangkuk bersama bubur sumsum.",
         "Beri es serut dan sirup merah, lalu sajikan."
-      ]
+      ],
+      "harga": [
+        12000,
+        3000,
+        7000,
+        2000,
+        1000,
+        8000,
+        10000
+      ],
+      "wiki": "Pisang ijo",
+      "kota_asal": "Makassar",
+      "lat": -5.1477,
+      "lon": 119.4327
     },
     {
       "id": 20,
@@ -617,7 +855,19 @@
         "Taburi ebi, sebagian serundeng, garam, gula, dan merica.",
         "Balik wajan menghadap api agar permukaan kering dan kecokelatan.",
         "Angkat, taburi sisa serundeng dan bawang goreng."
-      ]
+      ],
+      "harga": [
+        5000,
+        8000,
+        8000,
+        5000,
+        4000,
+        2000
+      ],
+      "wiki": "Kerak telor",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
     },
     {
       "id": 21,
@@ -648,7 +898,20 @@
         "Bungkus isian dengan kulit lumpia.",
         "Goreng hingga kecokelatan dan renyah.",
         "Masak bahan saus hingga mengental, sajikan bersama lumpia."
-      ]
+      ],
+      "harga": [
+        10000,
+        8000,
+        25000,
+        5000,
+        2000,
+        4000,
+        5000
+      ],
+      "wiki": "Lumpia Semarang",
+      "kota_asal": "Semarang",
+      "lat": -6.9667,
+      "lon": 110.4167
     },
     {
       "id": 22,
@@ -681,7 +944,21 @@
         "Tambahkan gula, aduk hingga larut.",
         "Kecilkan api, biarkan 10 menit agar rempah keluar.",
         "Saring dan sajikan hangat."
-      ]
+      ],
+      "harga": [
+        0,
+        3000,
+        2000,
+        2000,
+        2000,
+        2000,
+        5000,
+        2000
+      ],
+      "wiki": "Bir pletok",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
     },
     {
       "id": 23,
@@ -712,7 +989,20 @@
         "Tambahkan es serut.",
         "Siram dengan santan, sirup cocopandan, dan susu kental manis.",
         "Aduk perlahan dan sajikan segera."
-      ]
+      ],
+      "harga": [
+        15000,
+        15000,
+        10000,
+        5000,
+        6000,
+        12000,
+        5000
+      ],
+      "wiki": "Es teler",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
     },
     {
       "id": 24,
@@ -742,7 +1032,18 @@
         "Potong sayur, buah, tahu, tempe, dan cingur.",
         "Masukkan semua bahan ke cobek, aduk dengan bumbu.",
         "Sajikan dengan lontong dan kerupuk."
-      ]
+      ],
+      "harga": [
+        40000,
+        6000,
+        15000,
+        8000,
+        15000
+      ],
+      "wiki": "Rujak cingur",
+      "kota_asal": "Surabaya",
+      "lat": -7.2575,
+      "lon": 112.7521
     },
     {
       "id": 25,
@@ -773,7 +1074,20 @@
         "Lilitkan adonan pada batang serai.",
         "Bakar di atas bara sambil dibolak-balik hingga matang kecokelatan.",
         "Sajikan dengan sambal matah."
-      ]
+      ],
+      "harga": [
+        60000,
+        4000,
+        10000,
+        1000,
+        1000,
+        2000,
+        1000
+      ],
+      "wiki": "Sate lilit",
+      "kota_asal": "Klungkung",
+      "lat": -8.5389,
+      "lon": 115.4045
     },
     {
       "id": 26,
@@ -803,7 +1117,18 @@
         "Rebus bola ketan hingga mengapung, angkat.",
         "Rebus air, jahe, gula merah, dan pandan hingga harum, lalu saring.",
         "Sajikan ronde dalam kuah jahe hangat."
-      ]
+      ],
+      "harga": [
+        6000,
+        0,
+        5000,
+        15000,
+        12000
+      ],
+      "wiki": "Wedang ronde",
+      "kota_asal": "Solo",
+      "lat": -7.5755,
+      "lon": 110.8243
     }
   ]
 }
