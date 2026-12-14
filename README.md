@@ -1,4 +1,4 @@
-# 👋 Salsabilla Fadillah Safina! 🎉
+# 👋 I'm Salsabilla Fadillah Safina! 🎉
 
 ## 📋 Informasi Pribadi
 - **Nama**: Salsabilla Fadillah Safina
